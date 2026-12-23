@@ -1,0 +1,2 @@
+# app-ads.txt for Block Pop Pals.
+# The AdMob line (google.com, pub-..., DIRECT, f08c47fec0942fa0) is added once the AdMob account exists.

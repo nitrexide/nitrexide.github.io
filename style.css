@@ -1,0 +1,78 @@
+/* Block Pop Pals website: one soft, friendly look for every page. */
+:root {
+	--sky: #4dabf7;
+	--navy: #1c3d5a;
+	--sun: #ffd43b;
+	--paper: #ffffff;
+	--soft: #eef7ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+	margin: 0;
+	font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+	font-size: 17px;
+	line-height: 1.6;
+	color: var(--navy);
+	background: linear-gradient(180deg, #74c0fc 0%, var(--soft) 420px) no-repeat, var(--soft);
+	min-height: 100vh;
+}
+
+main {
+	max-width: 760px;
+	margin: 0 auto;
+	padding: 28px 18px 48px;
+}
+
+.card {
+	background: var(--paper);
+	border-radius: 22px;
+	padding: 28px 30px;
+	box-shadow: 0 8px 28px rgba(28, 61, 90, 0.12);
+	margin-bottom: 22px;
+}
+
+.banner {
+	display: block;
+	width: 100%;
+	border-radius: 22px;
+	box-shadow: 0 8px 28px rgba(28, 61, 90, 0.18);
+	margin-bottom: 22px;
+}
+
+header.top {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-bottom: 18px;
+}
+
+header.top img { width: 56px; height: 56px; border-radius: 14px; }
+header.top a { color: var(--navy); text-decoration: none; font-weight: 800; font-size: 22px; }
+
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 26px 0 6px; }
+p, li { margin: 0 0 12px; }
+a { color: #1971c2; }
+.muted { color: #5c7a94; font-size: 15px; }
+
+.button {
+	display: inline-block;
+	background: var(--sun);
+	color: var(--navy);
+	font-weight: 800;
+	text-decoration: none;
+	padding: 12px 22px;
+	border-radius: 16px;
+	box-shadow: 0 4px 0 #e0a800;
+	margin: 6px 8px 6px 0;
+}
+
+footer {
+	text-align: center;
+	font-size: 14px;
+	color: #5c7a94;
+}
+
+footer a { color: #5c7a94; }
